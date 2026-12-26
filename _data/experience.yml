@@ -1,34 +1,37 @@
-- title: Data Engineer
-  company: Walmart
+- title: Inventory Analyst
+  company: Jabil
   location: USA
   period: Jul 2025 - Present
   bullets:
-    - Built ingestion and transformation layers for a cloud data lake on ADLS Gen2, bringing together 10+ retail source systems and centralizing reporting for 50+ stakeholders.
-    - Developed 20+ automated ETL pipelines in Azure Data Factory, cutting out 15 hours/week of manual reconciliation.
-    - Moved legacy batch workflows to event-driven pipelines on Kafka and Event Hubs, increasing throughput 40% on high-volume transactional data.
-    - Optimized PySpark job performance through partitioning and join tuning techniques, accelerating execution efficiency by 35%.
-    - Put forecasting and anomaly detection models (Prophet, Isolation Forest) into production pipelines, reducing inventory discrepancies 25%.
-    - Mentored 3 junior engineers on Airflow DAG design and Spark best practices, improving team delivery velocity by 20%.
+    - Analyze inventory transactions using SQL and Excel to identify discrepancies between warehouse records and ERP systems.
+    - Develop Power BI dashboards to monitor inventory turnover, stock availability, order fulfillment and monthly inventory trends.
+    - Evaluate historical demand and material consumption patterns to support inventory forecasting and replenishment planning.
+    - Automate recurring inventory reports using Power Query and Excel VBA to reduce manual reporting efforts.
+    - Investigate inventory variances and communicate findings to procurement and operations teams to support purchasing decisions.
     
 
-- title: Data Engineer (Internship)
-  company: Walmart
+- title: Data Analyst Intern
+  company: Kaikili
   location: USA
-  period: May 2024 - Dec 2024
+  period: May 2024 - Sep 2024
   bullets:
-    - Supported migration of retail datasets from on-prem SQL Server to Snowflake using Snowpipe and micro-partitioning, reducing query latency by 30%.
-    - Built end-to-end ETL workflows using PySpark and Azure Data Factory, processing 2TB+ daily batch loads with 99.5% uptime.
-    - Established automated data validation checks and unit testing using Python, resolving data discrepancies across 3+ downstream systems.
-    - Coordinated with senior engineers to diagnose pipeline failures, reducing mean time to resolution by 40% and improving workflow reliability.
+    - Cleaned and analyzed customer datasets using SQL and Python (Pandas), resolving inconsistencies across multiple data sources.
+    - Created interactive dashboards in Tableau and Power BI to track customer engagement, business performance and operational trends.
+    - Used SQL joins, CTEs and window functions to investigate customer activity and address ad hoc reporting requests.
+    - Conducted exploratory data analysis and regression analysis to identify patterns in customer behavior and factors influencing retention.
+    - Automated recurring reports and data validation checks using Python, reducing manual reporting efforts.
+    - Worked with business teams to standardize KPI definitions and maintain consistent reporting across departments.
     
 
-- title: Data Engineer (Internship)
-  company: Maxgen Technologies
+- title: Data Analyst
+  company: Cigna Healthcare
   location: India
-  period: Aug 2021 - Jul 2023
+  period: Jan 2022 - Jul 2023
   bullets:
-    - Migrated legacy ETL from on-prem SQL Server and Teradata to Spark workflows, improving daily job reliability 27%.
-    - Ingested and transformed 5TB/day of transactional records on HDFS with zero data loss.
-    - Designed a data quality validation framework using Python and Hive, achieving 99% data integrity across 5M+ records.
-    - Implemented Star and Snowflake schemas with SCD Type II, speeding up downstream analytics delivery 20%.
-    - Reduced storage costs by 20% by adopting Parquet and ORC formats with Snappy/Gzip compression strategies.
+    - Analyzed healthcare claims using SQL and SAS to identify trends in medical costs, service utilization and provider performance.
+    - Developed Tableau and Power BI dashboards to monitor claims processing, healthcare expenditure and operational performance.
+    - Applied statistical techniques to identify unusual billing patterns and support fraud, waste and abuse (FWA) investigations.
+    - Automated recurring healthcare reports using Python and Excel VBA to reduce manual reporting and improve turnaround time.
+    - Investigated discrepancies across claims systems through data validation, reconciliation and root cause analysis.
+    - Collaborated with actuarial, clinical and operations teams to define performance metrics and present monthly findings to management.
+    - Followed HIPAA requirements when handling sensitive member information and preparing healthcare reports.
