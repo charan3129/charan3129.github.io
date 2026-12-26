@@ -1,14 +1,41 @@
-- category: Cloud & Warehousing
-  items: Azure (ADF, Databricks, Synapse, ADLS Gen2), Snowflake, AWS (S3, Redshift), BigQuery
+- category: Programming & Query Languages
+  items: SQL, Python, Pandas, NumPy, Matplotlib, Seaborn, PySpark, Spark SQL, SAS, PL/SQL, Bash, VBA
+
+- category: Advanced SQL
+  items: Joins, CTEs, Window Functions, Subqueries, Stored Procedures, Views, Temporary Tables, Query Optimization, Indexing, Aggregate Functions
+
+- category: Business Intelligence & Visualization
+  items: Power BI, Tableau, Looker, Streamlit, DAX, Power Query, Power BI Service, Interactive Dashboards, KPI Scorecards, Row-Level Security (RLS), Data Storytelling
+
+- category: Advanced Excel
+  items: Pivot Tables, Pivot Charts, XLOOKUP, VLOOKUP, INDEX-MATCH, SUMIFS, COUNTIFS, Power Pivot, Conditional Formatting, Macros, VBA, What-If Analysis
+
+- category: Statistical Analysis & Forecasting
+  items: Hypothesis Testing, A/B Testing, Regression Analysis, Correlation Analysis, Time Series Forecasting, Predictive Modeling, Anomaly Detection, Prophet, Isolation Forest
+
+- category: Business & Data Analytics
+  items: Exploratory Data Analysis (EDA), Trend Analysis, Variance Analysis, Root Cause Analysis, Cohort Analysis, Customer Segmentation, Retention Analysis, Ad Hoc Reporting, KPI Development
+
+- category: Cloud & Data Warehousing
+  items: Azure (ADF, Databricks, Synapse, ADLS Gen2), Microsoft Fabric, Snowflake, AWS (S3, Redshift), Google BigQuery, Azure SQL Database
+
+- category: Databases
+  items: SQL Server, MySQL, PostgreSQL, Oracle, Snowflake, Amazon Redshift, Azure Synapse Analytics
+
+- category: Data Modeling & Architecture
+  items: Dimensional Modeling, Kimball Star Schema, Snowflake Schema, SCD Type I/II, Semantic Models, Data Marts, Medallion Architecture, Lakehouse Architecture, Delta Lake
+
+- category: ETL & Data Integration
+  items: ETL/ELT, Azure Data Factory, Azure Databricks, Apache Airflow, dbt, REST APIs, JSON, Batch Processing, Incremental Loading, Data Pipeline Automation
 
 - category: Big Data & Streaming
-  items: PySpark, Kafka, Event Hubs, Hive, HDFS
+  items: Apache Spark, PySpark, Kafka, Azure Event Hubs, Hive, HDFS, Parquet, ORC
 
-- category: Languages & Tools
-  items: Python, SQL, Spark SQL, Airflow, dbt, Docker, Git, CI/CD, Terraform
+- category: Data Quality & Governance
+  items: Data Cleaning, Data Profiling, Data Validation, Data Reconciliation, Data Standardization, Data Quality Testing, Data Lineage, Metadata Management, HIPAA
 
-- category: Data Modeling
-  items: ETL/ELT, Kimball Star Schema, SCD Type I/II, Lakehouse Architecture, Delta Lake
+- category: Supply Chain & Healthcare Analytics
+  items: SAP, Oracle ERP, Inventory Optimization, Demand Forecasting, Safety Stock Analysis, Cycle Count Reconciliation, Healthcare Claims Analysis, Healthcare Utilization Analysis
 
-- category: Visualization
-  items: Power BI, Tableau, Looker, Streamlit
+- category: Development Tools & DevOps
+  items: Git, GitHub, Docker, Terraform, CI/CD, Azure DevOps, Jupyter Notebook, VS Code, Jira, Agile, Scrum
